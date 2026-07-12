@@ -236,4 +236,4 @@ This project is developed for educational and portfolio purposes.
 
 ✔ Professional Documentation
 
-✔ Interview Ready Portfolio Project
+
